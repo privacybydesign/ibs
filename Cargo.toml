@@ -4,7 +4,10 @@ version = "0.5.0"
 authors = ["Leon Botros <l.botros@cs.ru.nl>"]
 edition = "2021"
 rust-version = "1.91.1"
-categories = ["cryptography", "no-std", "elliptic-curve", "identity-based"]
+# Only slugs from https://crates.io/category_slugs. crates.io refuses the
+# upload when one is not on that list, and `cargo publish --dry-run` does not
+# check it.
+categories = ["cryptography", "no-std"]
 description = "Identity-Based Signature schemes"
 keywords = ["ibs", "signatures", "ecc", "no_std"]
 license = "MIT OR Apache-2.0"
