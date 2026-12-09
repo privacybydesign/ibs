@@ -1,6 +1,6 @@
 [package]
 name = "ibs"
-version = "0.4.0"
+version = "0.5.0"
 authors = ["Leon Botros <l.botros@cs.ru.nl>"]
 edition = "2021"
 rust-version = "1.91.1"
@@ -11,7 +11,7 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/privacybydesign/ibs"
 
 [dependencies]
-curve25519-dalek = { version = "=5.0.0-rc.1", features = [
+curve25519-dalek = { version = "5.1", features = [
   "alloc",
   "precomputed-tables",
   "digest",
